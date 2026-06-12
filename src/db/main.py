@@ -7,6 +7,8 @@ from sqlalchemy.orm import sessionmaker
 from typing import AsyncGenerator
 
 
+import utils.transport
+import utils.session
 async_engine = AsyncEngine(
     create_engine(
         url=Config.DATABASE_URL,

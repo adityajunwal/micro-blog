@@ -3,6 +3,8 @@ from .blogs.routes import router as blogs_router
 from contextlib import asynccontextmanager
 from .db.main import init_db
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def life_span(app: FastAPI):
     print(f"Server is starting...")
